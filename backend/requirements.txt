@@ -1,0 +1,25 @@
+# Core FastAPI Dependencies
+fastapi==0.110.1
+uvicorn==0.25.0
+pydantic==2.12.5
+python-dotenv==1.2.1
+python-multipart==0.0.20
+
+# MongoDB
+motor==3.3.1
+pymongo==4.5.0
+
+# Google Gemini AI
+google-generativeai==0.8.5
+pillow==12.0.0
+
+# OpenAI
+openai==2.9.0
+
+# HTTP Client
+httpx==0.28.1
+
+# Additional FastAPI dependencies
+starlette==0.37.2
+anyio==4.12.0
+typing_extensions==4.15.0
